@@ -122,6 +122,62 @@ button {
   color: var(--text);
 }
 
+/* Player names */
+.players {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.player {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.player__tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.player--x .player__tag {
+  color: var(--x);
+}
+.player--o .player__tag {
+  color: var(--o);
+}
+
+.player__input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.player__input::placeholder {
+  color: var(--muted);
+}
+
+.player--x .player__input:focus {
+  outline: none;
+  border-color: var(--x);
+  box-shadow: 0 0 0 3px rgba(255, 79, 154, 0.3);
+}
+.player--o .player__input:focus {
+  outline: none;
+  border-color: var(--o);
+  box-shadow: 0 0 0 3px rgba(45, 226, 230, 0.3);
+}
+
 /* Scoreboard */
 .scoreboard {
   width: 100%;
@@ -147,6 +203,10 @@ button {
 }
 
 .score__label {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   margin-top: 6px;
   font-size: 0.75rem;
   color: var(--muted);
