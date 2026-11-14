@@ -93,7 +93,8 @@ export default function Game() {
     <div className="game">
       <header className="header">
         <h1 className="title">
-          Tic<span>·</span>Tac<span>·</span>Toe
+          <span className="title__owner">Yousef&apos;s</span>
+          Tic<span className="title__dot">·</span>Tac<span className="title__dot">·</span>Toe
         </h1>
         <p className="subtitle">Round {round}</p>
       </header>
@@ -158,6 +159,7 @@ export default function Game() {
         {status}
       </p>
 
+      <div className="board-wrap">
       <div className={`board ${gameOver ? "board--over" : ""}`} role="group" aria-label="Game board">
         {board.map((cell, i) => {
           const winning = outcome.line?.includes(i);
@@ -174,6 +176,7 @@ export default function Game() {
             </button>
           );
         })}
+      </div>
       </div>
 
       <div className="actions">

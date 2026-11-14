@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Tic-Tac-Toe Arcade",
+  title: "Yousef's Tic-Tac-Toe",
   description: "A themed two-player Tic-Tac-Toe built with React and Next.js.",
 };
 

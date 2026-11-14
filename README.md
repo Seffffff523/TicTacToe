@@ -1,4 +1,4 @@
-# Tic-Tac-Toe Arcade
+# Yousef's Tic-Tac-Toe
 
 A themed, two-player Tic-Tac-Toe game built with **React** and **Next.js** (App Router, TypeScript).
 
